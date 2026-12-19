@@ -38,8 +38,9 @@
 |                                       | Sampler                  | +             | +             | +          | +           | +          | +          |
 |                                       | Shader                   | +             | +             | +          | +           | +          | +          |
 |                                       | Texture2D                | +             | +             | +          | +           | +          | +          |
-|                                       | Texture3D                | 3D            | 3D            | 3D         | 3D          | 3D         | 3D         |
+|                                       | Texture3D                | +             | +             | +          | +           | +          | +          |
 |                                       | TextureCube              | +             | +             | +          | +           | +          | +          |
+|                                       | Texture2DArray           | +             | +             | +          | +           | +          | +          |
 |                                       | DescriptorSet            | +             | +             | +          | +           | +          | +          |
 |                                       | Pipeline                 | +             | +             | +          | +           | +          | +          |
 |                                       | RenderPass               | +             | +             | +          | +           | +          | -          |
