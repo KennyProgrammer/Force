@@ -43,7 +43,7 @@
 |                                       | Texture2DArray           | +             | +             | +          | +           | +          | +          |
 |                                       | DescriptorSet            | +             | +             | +          | +           | +          | +          |
 |                                       | Pipeline                 | +             | +             | +          | +           | +          | +          |
-|                                       | RenderPass               | +             | +             | +          | +           | +          | -          |
+|                                       | RenderPass               | +             | +             | +          | +           | +          | +          |
 |                                       | Framebuffer              | +             | +             | +          | +           | +          | +          |
 |                                       | CommandBuffer            | +             | +             | +          | +           | +          | +          |
 
