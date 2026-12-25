@@ -4,15 +4,15 @@
 
 ## Overview
 
-[**Force**](https://danil-dukhovenko.gitbook.io/force) is a game engine for making **any 2D and 3D (in future) graphics applications, games**. It is written in C/C++ with C# as scripting language. Force support [OpenGL](https://www.khronos.org/opengl/), [DirectX](https://en.wikipedia.org/wiki/DirectX) and currently in deep dev
+[**Force**](https://danil-dukhovenko.gitbook.io/force) is a game engine for making **any 2D and 3D (in future) graphics applications, games**. It is written in C/C++ with C# as scripting language. Force support [OpenGL](https://www.khronos.org/opengl/), [DirectX](https://en.wikipedia.org/wiki/DirectX) and 
 [Vulkan](https://www.khronos.org/vulkan/) rendering API's. Its supports Windows for now as main platform, other desktop platforms (Mac, Linux) and mobile platforms (IOS, Android) will be also support in a far future. 
 
-| 🛠️ **Build** | 📑 **Type** | 3305 commits / +203 local detached HEAD|
+| 🛠️ **Build** | 📑 **Type** | 3,475 commits / +150 local detached HEAD|
 |------|------|------|
 | 🟢[0.4.0](https://danil-dukhovenko.gitbook.io/force/other/updates/force-0.4.0)| Pre-release | 100% |
 🔴[2025.b1](https://danil-dukhovenko.gitbook.io/force/other/updates/force-2025.b1.dbg-preview-1)| Preview 3 |   60% |
-🟠[2026.XX](https://github.com/KennyProgrammer/ForceDevVK)| Vulkan API |   98% |
-|| DirectX 12 |   98% |
+🟠[2026.XX](https://github.com/KennyProgrammer/ForceDevVK)| Vulkan API | Editor Test Left |
+|| DirectX 12 | Editor Test Left |
 
 Looking for other builds? Go to updates [page](https://danil-dukhovenko.gitbook.io/force/other/updates). 
 
@@ -40,7 +40,7 @@ The [other documented](https://danil-dukhovenko.gitbook.io/force/other) stuff su
 ## Additional Information
 
 ### Desktop Upgrade
-PC upgrade is finished, now whats lefts just its to move last 200 commits (2 mouths of work) survived that currently not pushed to main repo from old HDD to new SSD.  And finally this upgrade opens a path to Vulkan and DirectX 12, last APIs that was not added because my old GPU was not supported them.  Right now im already started to write Vulkan backend to see that my recent RHI abstraction fits Vulkan requirements.
+PC upgrade is finished, now whats lefts just its to move last 200 commits (2 mouths of work) survived that currently not pushed to main repo from old HDD to new SSD.  And finally this upgrade opens a path to Vulkan and DirectX 12, last APIs that was not added because my old GPU was not supported them.  Right now im already started to write Vulkan and DirectX 12 backend to see that my recent RHI abstraction fits modern requirements. And thats lost commits already recovered they will be pushed right on top new renderer!
 
 ### Contributors
 
